@@ -1,0 +1,18 @@
+﻿{
+    "section":  "data-transformation",
+    "category":  "sql-power-query-etl",
+    "n":  7,
+    "title":  "Hybrid - Inventory Reconciliation Pipeline",
+    "desc":  "A hybrid SQL and Power Query pipeline that stages SAP stock, warehouse counts, and product master data, then merges, classifies exceptions, and produces a clean inventory reconciliation report.",
+    "code":  "https://github.com/Naadir-Dev-Portfolio/Hybrid-Inventory-Reconciliation-Pipeline/blob/main/README.md",
+    "details":  "https://github.com/Naadir-Dev-Portfolio/Hybrid-Inventory-Reconciliation-Pipeline/blob/main/README.md",
+    "tags":  [
+                 "SQL",
+                 "Power Query",
+                 "Inventory",
+                 "Reconciliation",
+                 "ETL",
+                 "Variance Analysis"
+             ]
+}
+
